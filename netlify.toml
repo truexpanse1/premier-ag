@@ -1,0 +1,83 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/services/premier-hay"
+  to   = "/hay.html"
+  status = 301
+
+[[redirects]]
+  from = "/services/feed-and-supplements"
+  to   = "/ranch-supply-feed-supplements.html"
+  status = 301
+
+[[redirects]]
+  from = "/ranch-supply-feed-supplements"
+  to   = "/ranch-supply-feed-supplements.html"
+  status = 301
+
+[[redirects]]
+  from = "/soil-amendments-spreading"
+  to   = "/soil-amendments-spreading.html"
+  status = 301
+
+[[redirects]]
+  from = "/premier-ag-cubes"
+  to   = "/premier-ag-cubes.html"
+  status = 301
+
+[[redirects]]
+  from = "/ranch-supply-apparel"
+  to   = "/ranch-supply-apparel.html"
+  status = 301
+
+[[redirects]]
+  from = "/ranch-supply-arrowquip-cattle-handling-equipment"
+  to   = "/ranch-supply-arrowquip-cattle-handling-equipment.html"
+  status = 301
+
+[[redirects]]
+  from = "/about-us"
+  to   = "/about-us.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to   = "/contact-us.html"
+  status = 301
+
+[[redirects]]
+  from = "/hay"
+  to   = "/hay.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy"
+  to   = "/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/terms-and-conditions"
+  to   = "/terms-and-conditions.html"
+  status = 301
